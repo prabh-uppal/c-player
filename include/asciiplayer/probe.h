@@ -1,7 +1,4 @@
-cp -r /mnt/e/c-player/include/asciiplayer /mnt/c/WINDOWS/system32/c++project/c-player/include/
-cp /mnt/e/c-player/src/main.cpp /mnt/c/WINDOWS/system32/c++project/c-player/src/main.cpp
-cd /mnt/c/WINDOWS/system32/c++project/c-player
-make#pragma once
+#pragma once
 
 #include <string>
 
